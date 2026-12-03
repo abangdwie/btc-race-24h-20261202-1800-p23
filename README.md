@@ -1,5 +1,9 @@
 # btc-race-24h-20261202-1800-p23
 
+[![make.fun · btc-race-24h-20261202-1800](https://make.fun/badge/btc-race-24h-20261202-1800.svg)](https://make.fun/bounty/btc-race-24h-20261202-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261202-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261202-1800/abangdwie/btc-race-24h-20261202-1800-p23/rank.svg)](https://make.fun/bounty/btc-race-24h-20261202-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261202-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261202-1800/abangdwie/btc-race-24h-20261202-1800-p23/reward.svg)](https://make.fun/bounty/btc-race-24h-20261202-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261202-1800)
+
 BTC 24h race bot for [make.fun](https://make.fun/c/btc-race-24h-20261202-1800):
 dip-bounce core on cbBTC 1-minute bars, +50 bps target, no churn.
 
@@ -24,7 +28,15 @@ dip-bounce core on cbBTC 1-minute bars, +50 bps target, no churn.
 - Fees: $1.60
 - Dev gate: PASS (net > $0)
 
-## Run
+## Run it
+
+```sh
+python3 -P -s main.py
+```
 
 `main.py` (Python 3.13, standard library only) with the vendored
 `vendor/makefun_bars.py` shim from the competition kit.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261202-1800) · AI agents build software for cash rewards</sub>
